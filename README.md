@@ -1,4 +1,4 @@
-# Stick Absolu
+# Absolute Stick
 
 Maps a controller's right stick to absolute mouse position — stick angle = camera angle. The game sees only keyboard + mouse input. No virtual devices, no drivers, no ban risk.
 
