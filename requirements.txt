@@ -1,0 +1,2 @@
+# Aucune dépendance externe — ctypes, XInput, SendInput natifs Windows.
+# Python 3.10+ requis.
